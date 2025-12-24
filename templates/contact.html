@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<section style="
+    background-image:url('{% static 'css/images/slide 1.jpg' %}');
+    min-height:100vh;
+    background-size:cover;
+    position:relative;
+">
+
+<div style="
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.85);
+"></div>
+
+<div class="container py-5 position-relative">
+  <h2>Contact Us</h2>
+  <p>Email: support@nammakanoonu.com</p>
+  <p>Phone: +91 95915 73526</p>
+</div>
+
+</section>
+
+{% endblock %}

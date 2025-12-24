@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<section style="
+    background-image:url('{% static 'css/images/slide 1.jpg' %}');
+    height:400px;
+    background-size:cover;
+    position:relative;
+">
+  <div style="
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.8);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+  ">
+    <div>
+      <h1>About Namma Kanoonu</h1>
+      <p>Your trusted legal companion</p>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2>Who We Are</h2>
+  <p>
+    Namma Kanoonu is committed to transparent legal education,
+    justice-oriented services, and student success.
+  </p>
+</section>
+
+{% endblock %}

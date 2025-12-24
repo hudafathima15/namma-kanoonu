@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="container my-5">
+  <h2>Our Courses</h2>
+
+  <div class="card p-4 my-3">
+    <h4>3 Year LLB</h4>
+    <p>Comprehensive law program for graduates.</p>
+    <a href="{% url 'contact' %}" class="btn btn-neon">Join Now</a>
+  </div>
+
+  <div class="card p-4 my-3">
+    <h4>5 Year BA LLB</h4>
+    <p>Integrated law course after 12th.</p>
+    <a href="{% url 'contact' %}" class="btn btn-neon">Join Now</a>
+  </div>
+
+  <div class="card p-4 my-3">
+    <h4>5 Year B.Com LLB</h4>
+    <p>Business + law integrated program.</p>
+    <a href="{% url 'contact' %}" class="btn btn-neon">Join Now</a>
+  </div>
+
+</section>
+
+{% endblock %}
